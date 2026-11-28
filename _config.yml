@@ -17,8 +17,6 @@ title: Onsimini
 url: "https://onsimini.github.io"
 baseurl: ""
 locale: fr-FR
-email: onsimini@gmail.com
-twitter_username: onsimini
 github_username: onsimini
 minimal_mistakes_skin: dark
 search: false
@@ -59,7 +57,6 @@ plugins:
 
 author:
   name   : "Gontran SION"
-  avatar : "/assets/images/bio-photo.jpg"
   links:
     # - label: "Twitter"
     #   icon: "fab fa-fw fa-twitter-square"

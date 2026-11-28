@@ -1,27 +1,20 @@
-# Minimal Mistakes remote theme starter
+# onsimini.github.io
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Blog personnel, publié avec GitHub Pages et le thème [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) (`remote_theme`).
 
-Contains basic configuration to get you a site with:
+## Prévisualiser en local
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+```
+bundle install
+bundle exec jekyll serve --drafts
+```
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
+Le site est alors disponible sur http://localhost:4000.
 
----
+## Écrire un post
 
-## Troubleshooting
+1. Copier `_drafts/modele.md` vers `_posts/AAAA-MM-JJ-titre.md`.
+2. Modifier l'en-tête (titre, date, catégories, tags) et écrire le contenu.
+3. Committer et pousser sur `master` : GitHub Pages reconstruit le site.
 
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
-
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+Un fichier placé dans `_drafts/` n'est jamais publié.
